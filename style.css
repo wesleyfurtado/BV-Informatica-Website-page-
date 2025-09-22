@@ -1,0 +1,224 @@
+* {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background-color: #0A1D3B;
+    color: #ffffff;
+    line-height: 1.6;
+  }
+
+
+  /* Botão flutuante do WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+  }
+  
+  .whatsapp-float img {
+    width: 60px;
+    height: 60px;
+    transition: transform 0.3s ease;
+  }
+  
+  .whatsapp-float img:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Botão da seção de contato */
+  .whatsapp-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #25D366;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+  }
+  
+  .whatsapp-button:hover {
+    background-color: #1ebe5b;
+  }
+  
+  header {
+    background: #081630;
+    padding: 20px;
+    text-align: center;
+  }
+
+  header img {
+    height: 80px;
+  }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0d1b2a;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .nav-links li a:hover {
+    color: #4FC3F7;
+  }
+  
+
+  .menu-toggle {
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+  }
+  
+
+  @media (max-width: 768px) {
+    .menu-toggle {
+      display: block;
+    }
+
+    .nav-links {
+      position: absolute;
+      top: 60px;
+      right: 0;
+      width: 100%;
+      flex-direction: column;
+      background-color: #0d1b2a;
+      display: none;
+      padding: 20px;
+      gap: 10px;
+    }
+  
+    .nav-links.active {
+      display: flex;
+    }
+  
+    .nav-links li {
+      text-align: right;
+    }
+  }
+  
+  section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+
+  h2 {
+    color: #4FC3F7;
+    margin-bottom: 20px;
+    font-size: 28px;
+  }
+
+  ul {
+    list-style: disc inside;
+  }
+
+  blockquote {
+    background: #132D55;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #4FC3F7;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #132D55;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  input, textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+
+  button {
+    padding: 10px;
+    background: #4FC3F7;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    margin-top: 20px;
+  }
+
+  footer {
+    background: #081630;
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #bbb;
+  }
+
+  footer {
+    background-color: #0a1a3a;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+  }
+  
+  footer .social-media {
+    margin-bottom: 10px;
+  }
+  
+  footer .social-media a {
+    margin: 0 8px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+  }
+  
+  footer .social-media a:hover {
+    transform: scale(1.2);
+  }
+  
+  footer .social-media img {
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+  }
+  
+
+  @media (max-width: 600px) {
+    header img {
+      height: 60px;
+    }
+  }
